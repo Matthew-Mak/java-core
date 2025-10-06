@@ -2,7 +2,7 @@ package lessons.lesson02.practice;
 
 import java.util.Scanner;
 
-public class Main {
+public class Practice {
     public static void main(String[] args) {
 
 //        // Вывести числа от 1 до 100 (каждые 10 цифр в одну строку и каждую группу с новой строки).
