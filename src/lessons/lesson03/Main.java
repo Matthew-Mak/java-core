@@ -371,7 +371,7 @@ class Fighter {
                 System.out.println(second.getName() + " HP: " + Math.max(0, second.health));
 
                 if (second.health <= 0) {
-                    System.out.println("\nЦУЗУКЕ, ПОБЕДА ЗА" + first.getName());
+                    System.out.println("\nЦУЗУКЕ, ПОБЕДА ЗА " + first.getName());
                     break;
                 }
             }
@@ -384,7 +384,7 @@ class Fighter {
                 System.out.println(first.getName() + " HP: " + Math.max(0, first.health));
 
                 if (first.health <= 0) {
-                    System.out.println("\nЦУЗУКЕ, ПОБЕДА ЗА" + second.getName());
+                    System.out.println("\nЦУЗУКЕ, ПОБЕДА ЗА " + second.getName());
                     break;
                 }
             }
@@ -456,7 +456,7 @@ public class Main {
 
         // 5. Book
         System.out.println("\n----------------------------------------------------------");
-        Book book1 = new Book("8-800-555-35-35", "Волчица и Пряности", "Изуна Хасекура", 1869);
+        Book book1 = new Book("8-800-555-35-35", "Волчица и Пряности", "Изуна Хасекура", 2006);
         Book.addNewBook(book1);
         System.out.println(book1.getBookInfo());
         book1.reserveBook();
