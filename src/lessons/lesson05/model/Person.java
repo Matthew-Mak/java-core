@@ -1,10 +1,10 @@
 package lessons.lesson05.model;
 
 public abstract class Person {
-    int id;
-    String fio;
-    String email;
-    String phone;
+    private int id;
+    private String fio;
+    private String email;
+    private String phone;
 
     public Person(int id, String fio, String email, String phone) {
         this.id = id;
@@ -41,5 +41,9 @@ public abstract class Person {
 
     public abstract String getInfo();
 
-    
+
+    @Override
+    public String toString() {
+        return getFio() + " (ID: " + id + ")";
+    }
 }
