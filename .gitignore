@@ -30,3 +30,6 @@ bin/
 
 ### I don't like .idea in my repo :( ###
 .idea
+
+### Seats file doesn't need to be at the repo ###
+seats.csv
