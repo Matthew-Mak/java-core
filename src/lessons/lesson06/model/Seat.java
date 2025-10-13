@@ -4,13 +4,11 @@ import java.util.Objects;
 import lessons.lesson06.enums.SeatClass;
 import lessons.lesson06.exceptions.BookingException;
 
-/**
- * Место в самолёте.
- */
+
 public class Seat {
     private final int number;
     private final SeatClass seatClass;
-    private String passengerName; // null or empty == свободно
+    private String passengerName; // если значение не задано, значит место свободно
 
     public Seat(int number, SeatClass seatClass) {
         this.number = number;
@@ -56,19 +54,16 @@ public class Seat {
 
     @Override
     public String toString() {
-        return String.format("Seat %2d [%s] - %s",
-                number, seatClass, isBooked() ? ("BOOKED by " + passengerName) : "FREE");
+        return String.format("Место %2d [%s] - %s",
+                number, seatClass, isBooked() ? ("Забронировано клиентом: " + passengerName) : "Свободно");
     }
 
-    /**
-     * Для сохранения в CSV-подобный файл.
-     */
+
     public String toDataLine() {
         return number + "|" + seatClass + "|" + (passengerName == null ? "" : passengerName);
     }
 
     public static Seat fromDataLine(String line) throws BookingException {
-        // line format: seatNumber|seatClass|passengerName
         String[] parts = line.split("\\|", -1);
         if (parts.length < 2) throw new BookingException("Неверный формат данных: " + line);
         try {
