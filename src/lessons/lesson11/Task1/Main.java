@@ -62,6 +62,7 @@ class Subscriber implements Runnable {
     }
 }
 
+
 public class Main {
     public static void main(String[] args) {
         BlockingQueue<String> queue = new LinkedBlockingQueue<>();
